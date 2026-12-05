@@ -20,7 +20,7 @@ const slides: HeroSlide[] = [
     mediaType: "image",
     imageAlt: "AFM India church leaders welcoming the congregation",
     eyebrow: "Apostolic Faith Mission in India",
-    heading: "AFM",
+    heading: "AFM India",
     description:
       "And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.",
     cta: "Join Us",
@@ -184,7 +184,7 @@ export function HeroCarousel() {
                 {activeSlide.eyebrow}
               </p>
               <h1
-                className={`${activeSlide.heading === "AFM" ? "font-display" : "font-sans"} text-6xl font-medium leading-none tracking-tight sm:text-7xl md:text-8xl`}
+                className={`${activeSlide.heading === "AFM India" ? "font-display" : "font-sans"} text-6xl font-medium leading-none tracking-tight sm:text-7xl md:text-8xl`}
               >
                 {activeSlide.heading}
               </h1>

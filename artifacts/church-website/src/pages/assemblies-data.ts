@@ -261,7 +261,7 @@ export const assemblies: Assembly[] = [
 
 {
     id: "6",
-    slug: "Bethel;",
+    slug: "bethel",
     name: "Bethel Assembly",
     tagline: "House Of God",
     description: "Bethel Jacob slept at this location while fleeing from his brother Esau and saw a vision of a ladder or stairway reaching to heaven with angels ascending and descending. He named the place Bethel because he felt it was the gate of heaven.",
@@ -305,7 +305,7 @@ export const assemblies: Assembly[] = [
 
 {
     id: "7",
-    slug: "Salem;",
+    slug: "salem",
     name: "Salem Assembly",
     tagline: "Peace",
     description: "Salem is an ancient place name tied to peace, most notably the city ruled by Melchizedek. It comes from the Hebrew root šālēm (related to shalom), meaning whole, complete, or peace,",

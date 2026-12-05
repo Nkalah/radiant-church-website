@@ -16,8 +16,7 @@ import { EventDetailSkeleton } from "@/components/events/EventDetailSkeleton";
 import { EventNotFound } from "@/components/events/EventNotFound";
 import { motion } from "framer-motion";
 
-// TODO: replace with the real church/site name (also update anywhere else this is hardcoded).
-const SITE_NAME = "Grace Community Church";
+const SITE_NAME = "AFM India";
 
 export default function EventDetail() {
   const { id } = useParams<{ id: string }>();
@@ -41,25 +40,52 @@ export default function EventDetail() {
     document.title = `${event.title} | ${SITE_NAME}`;
 
     const description = event.description?.slice(0, 155) ?? `Join us for ${event.title}.`;
-    const descriptionTag = document.querySelector('meta[name="description"]');
-    const previousDescription = descriptionTag?.getAttribute("content") ?? null;
-    descriptionTag?.setAttribute("content", description);
+    const metaValues = [
+      ['name', "description", description],
+      ['property', "og:title", `${event.title} | ${SITE_NAME}`],
+      ['property', "og:description", description],
+      ['name', "twitter:title", `${event.title} | ${SITE_NAME}`],
+      ['name', "twitter:description", description],
+    ] as const;
+    const previousMetaValues = metaValues.map(([attribute, name]) => {
+      const meta = document.head.querySelector<HTMLMetaElement>(
+        `meta[${attribute}="${name}"]`,
+      );
+      return { meta, content: meta?.content ?? null };
+    });
+    metaValues.forEach(([attribute, name, content]) => {
+      document.head
+        .querySelector<HTMLMetaElement>(`meta[${attribute}="${name}"]`)
+        ?.setAttribute("content", content);
+    });
 
-    let ogImageTag = document.querySelector('meta[property="og:image"]');
-    const createdOgTag = !ogImageTag && !!event.imageUrl;
-    if (event.imageUrl) {
-      if (!ogImageTag) {
-        ogImageTag = document.createElement("meta");
-        ogImageTag.setAttribute("property", "og:image");
-        document.head.appendChild(ogImageTag);
-      }
-      ogImageTag.setAttribute("content", event.imageUrl);
+    const imageMetaValues = [
+      ['property', "og:image"],
+      ['name', "twitter:image"],
+    ] as const;
+    const previousImageValues = imageMetaValues.map(([attribute, name]) => {
+      const meta = document.head.querySelector<HTMLMetaElement>(
+        `meta[${attribute}="${name}"]`,
+      );
+      return { meta, content: meta?.content ?? null };
+    });
+    const imageUrl = event.imageUrl;
+    if (imageUrl) {
+      imageMetaValues.forEach(([attribute, name]) => {
+        document.head
+          .querySelector<HTMLMetaElement>(`meta[${attribute}="${name}"]`)
+          ?.setAttribute("content", imageUrl);
+      });
     }
 
     return () => {
       document.title = previousTitle;
-      if (previousDescription !== null) descriptionTag?.setAttribute("content", previousDescription);
-      if (createdOgTag && ogImageTag) ogImageTag.remove();
+      previousMetaValues.forEach(({ meta, content }) => {
+        if (meta && content !== null) meta.content = content;
+      });
+      previousImageValues.forEach(({ meta, content }) => {
+        if (meta && content !== null) meta.content = content;
+      });
     };
   }, [event]);
 

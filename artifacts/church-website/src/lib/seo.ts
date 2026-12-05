@@ -5,12 +5,11 @@ export const SITE_URL = "https://afm-india.netlify.app";
 export const ORGANIZATION_NAME = "Apostolic Faith Mission in India";
 export const ORGANIZATION_ALTERNATE_NAME = "AFM India";
 export const ORGANIZATION_DESCRIPTION =
-  "A Christian church and ministry organization serving communities in India.";
+  "A Christian church sharing the Gospel and serving communities through worship, prayer, biblical teaching, fellowship, discipleship, and outreach.";
 export const LOGO_URL = `${SITE_URL}/afm.jpg`;
 export const SOCIAL_URLS = [
   "https://www.instagram.com/afm_in_india/",
   "https://www.facebook.com/profile.php?id=61586109035850",
-  "https://chat.whatsapp.com/Il9Fj0qOx8VDDq4xpNopQZ",
 ];
 
 export interface PageMetadata {
@@ -25,7 +24,7 @@ export const seoRoutes: PageMetadata[] = [
     path: "/",
     title: "Apostolic Faith Mission in India | AFM India Official Website",
     description:
-      "Discover Apostolic Faith Mission in India (AFM India), our church leadership, assemblies, ministries, history and mission. Explore our official website and learn more about the ministry.",
+      "Welcome to Apostolic Faith Mission in India (AFM India). Discover our Christian mission, assemblies, ministries, worship, prayer, biblical teaching, and fellowship across communities in India.",
     label: "Home",
   },
   {
@@ -112,6 +111,69 @@ export const seoRoutes: PageMetadata[] = [
       "Read articles, stories and reflections on faith and ministry from Apostolic Faith Mission in India.",
     label: "Articles",
   },
+  {
+    path: "/blog/1",
+    title: "Walking by Faith in an Age of Uncertainty | AFM India",
+    description:
+      "A reflection from AFM India on trusting God and walking by faith in every season of uncertainty.",
+    label: "Walking by Faith in an Age of Uncertainty",
+  },
+  {
+    path: "/blog/2",
+    title: "The Power of Corporate Prayer | AFM India",
+    description:
+      "Explore why shared prayer matters to church life in this teaching from Apostolic Faith Mission in India.",
+    label: "The Power of Corporate Prayer",
+  },
+  {
+    path: "/blog/3",
+    title: "Raising a Generation for God | AFM India",
+    description:
+      "Apostolic Faith Mission in India reflects on investing in and encouraging the next generation of believers.",
+    label: "Raising a Generation for God",
+  },
+  {
+    path: "/sermons/1",
+    title: "Word to the Spirit | AFM India Sermon",
+    description:
+      "Listen to a message from Apostolic Faith Mission in India about being led by the Spirit of God.",
+    label: "Word to the Spirit",
+  },
+  {
+    path: "/sermons/2",
+    title: "Identified with Christ | AFM India Sermon",
+    description:
+      "A sermon from AFM India exploring what it means to be identified with Christ in his death, burial, and resurrection.",
+    label: "Identified with Christ",
+  },
+  {
+    path: "/sermons/3",
+    title: "Identified With Christ | AFM India Sermon",
+    description:
+      "Hear a message from Apostolic Faith Mission in India about living in the new identity believers have in Christ.",
+    label: "Identified With Christ",
+  },
+  {
+    path: "/sermons/4",
+    title: "Most Beloved Apostle | AFM India Sermon",
+    description:
+      "A message from AFM India on apostolic ministry and the calling to plant churches.",
+    label: "Most Beloved Apostle",
+  },
+  {
+    path: "/sermons/5",
+    title: "The Great Unveiling | AFM India Sermon",
+    description:
+      "A message from Apostolic Faith Mission in India about hope and what God is doing in the church.",
+    label: "The Great Unveiling",
+  },
+  {
+    path: "/sermons/6",
+    title: "Ichabod | AFM India Sermon",
+    description:
+      "A sermon from AFM India reflecting on the presence of God and remaining close to his glory.",
+    label: "Ichabod",
+  },
 ];
 
 const pageMetadataByPath = new Map(
@@ -195,7 +257,7 @@ export function getStructuredData(metadata: PageMetadata) {
   const canonicalUrl = `${SITE_URL}${metadata.path === "/" ? "/" : metadata.path}`;
   const graph: Record<string, unknown>[] = [
     {
-      "@type": "Church",
+      "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: ORGANIZATION_NAME,
       alternateName: ORGANIZATION_ALTERNATE_NAME,
@@ -208,7 +270,8 @@ export function getStructuredData(metadata: PageMetadata) {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
-      name: `${ORGANIZATION_NAME} (${ORGANIZATION_ALTERNATE_NAME})`,
+      name: ORGANIZATION_ALTERNATE_NAME,
+      alternateName: ORGANIZATION_NAME,
       publisher: { "@id": `${SITE_URL}/#organization` },
     },
     {
@@ -221,27 +284,6 @@ export function getStructuredData(metadata: PageMetadata) {
       about: { "@id": `${SITE_URL}/#organization` },
     },
   ];
-
-  if (metadata.path !== "/") {
-    graph.push({
-      "@type": "BreadcrumbList",
-      "@id": `${canonicalUrl}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE_URL}/`,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: metadata.label,
-          item: canonicalUrl,
-        },
-      ],
-    });
-  }
 
   return { "@context": "https://schema.org", "@graph": graph };
 }
@@ -276,6 +318,7 @@ export function renderSeoHead(metadata: PageMetadata) {
     <meta property="og:type" content="website" />
     <meta property="og:url" content="${url}" />
     <meta property="og:image" content="${image}" />
+    <meta property="og:image:alt" content="Apostolic Faith Mission in India logo" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${title}" />
     <meta name="twitter:description" content="${description}" />

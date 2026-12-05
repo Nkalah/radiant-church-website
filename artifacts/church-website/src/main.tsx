@@ -3,7 +3,10 @@ import App from "./App";
 import "./index.css";
 import { setBaseUrl } from "@workspace/api-client-react";
 
-setBaseUrl("http://localhost:3001/api");
+const apiBaseUrl =
+  import.meta.env.VITE_API_BASE_URL ??
+  (import.meta.env.DEV ? "http://localhost:3001/api" : null);
+setBaseUrl(apiBaseUrl);
 
 const rootElement = document.getElementById("root");
 if (!rootElement) throw new Error("Missing application root element");
