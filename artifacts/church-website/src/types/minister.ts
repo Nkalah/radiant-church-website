@@ -36,6 +36,8 @@ export interface Minister {
   state?: string;
   email?: string;
   phone?: string;
+  profileStatus?: string;
+  legacyTitle?: string;
   languages?: string[];
   galleryImages?: string[];
   recentEvents?: MinistryEvent[];

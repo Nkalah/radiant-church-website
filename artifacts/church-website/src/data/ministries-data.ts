@@ -201,7 +201,7 @@ export const ministriesData: Minister[] = [
     state: "Uttar Pradesh",
     email: "media@afmindia.org",
     phone: "+91 98765 00005",
-    languages: ["English", "Hindi"],
+    languages: ["English"],
     galleryImages: ["/peter.jpg", "/fam.jpg", "/ko.jpg", "/ko1.jpg"],
     recentEvents: [
       { year: "2026", title: "Media Team Conference" },
@@ -210,6 +210,64 @@ export const ministriesData: Minister[] = [
     ],
     socialLinks: {},
   },
+{
+  id: 5,
+  name: "Pastor Andrew",
+  category: "Ministry Pioneer",
+  leader: "Foundational Ministry Servant",
+  meetingTime: "In Loving Memory",
+  
+  description:
+    "One of the pioneering servants who helped establish and guide the ministry in India. Through his dedication, spiritual guidance, and commitment to God's work, he played an important role in the early journey of the ministry.",
+
+  imageUrl: "/andrew.jpeg",
+
+  bio:
+    "Pastor Andrew holds a special place in the history of our ministry in India. During the early days, when the ministry was still taking its first steps and had only a few members, he was among those who helped guide, support, and establish the work of God.\n\nHe played an important role in leading and facilitating online services, helping keep the ministry connected and spiritually encouraged during its foundational season. His willingness to serve, guide others, and contribute to the work was part of the foundation upon which the ministry continued to grow.\n\nHe was not the overall leader or bishop of the ministry, but one of the faithful servants who helped guide the work in India during its early beginnings. His contribution remains an important part of our story.\n\nThough he has graduated to glory, the impact of his service and the part he played in the early journey of the ministry will always be remembered. We honour his life, his dedication, and his contribution to the work of God in India.",
+
+  quote:
+    "The work of God is built through the faithfulness of those who are willing to serve, even in the smallest beginnings.",
+
+  vision:
+    "To see the work of God established, strengthened, and reaching people through faithful service and spiritual guidance.",
+
+  mission: [
+    "Help establish the ministry during its early days in India",
+    "Guide and support the early ministry team",
+    "Facilitate and lead online church services",
+    "Encourage spiritual growth and fellowship among the early members"
+  ],
+
+  responsibilities: [
+    "Early Ministry Guidance",
+    "Online Service Leadership",
+    "Spiritual Support",
+    "Foundational Ministry Development"
+  ],
+
+  favoriteScripture:
+    "I have fought the good fight, I have finished the race, I have kept the faith.",
+
+  scriptureReference: "2 Timothy 4:7",
+
+  assembly: "AFM in India",
+  state: "India",
+
+  languages: ["English , Shona"],
+
+  galleryImages: [
+    "/andrew00.jpeg",
+    "/pastor andrew.jpeg",
+    "/pastorandrew2.jpeg"
+  ],
+
+  recentEvents: [],
+
+  socialLinks: {},
+
+  profileStatus: "Graduated to Glory",
+  legacyTitle: "A Pioneer of the Work in India"
+},
   {
     id: 6,
     name: "Discipleship Class Leader",
