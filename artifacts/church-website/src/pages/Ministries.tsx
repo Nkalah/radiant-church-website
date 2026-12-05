@@ -183,10 +183,11 @@ function LeadershipSection({
 
 const visionary = ministriesData.filter((minister) => minister.id === 1);
 const pioneerMinisters = ministriesData.filter(
-  (minister) => minister.id >= 2 && minister.id <= 5,
+  (minister) =>
+    (minister.id >= 2 && minister.id <= 5) || minister.id === 15,
 );
 const ministerialLeadership = ministriesData.filter(
-  (minister) => minister.id >= 6,
+  (minister) => minister.id >= 6 && minister.id <= 14,
 );
 
 export default function Ministries() {

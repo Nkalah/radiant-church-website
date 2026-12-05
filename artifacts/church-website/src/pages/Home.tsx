@@ -28,7 +28,7 @@ export default function Home() {
     { id: 1, name: "Reverend N.Jecheche", location: "Shiloh, Punjab", quote: "This church changed my life. The community and teaching here is unlike anything I have ever experienced.", avatarUrl: "rev.jpg" },
     { id: 2, name: "Minister Peter", location: "Koinonia, Greater Noida", quote: "I found true fellowship and purpose here. The Word is preached with power and conviction every single week.", avatarUrl: "peter.jpg" },
     { id: 3, name: "Minister Praise", location: "Rehoboth, Chandigarh", quote: "From the moment I walked in, I felt at home. God is truly moving in this place in remarkable ways.",avatarUrl: "praise.jpg"},
-    { id: 4, name: "Minister Shekainah", location: "Rehoboth, Chandigarh", quote: "Serving in  the house of the Lord is smomething that has changed the my life physically and spiritually.",avatarUrl: "sheky.jpg"},
+    { id: 4, name: "Minister Shekainah", location: "Rehoboth, Chandigarh", quote: "Serving in  the house of the Lord is something that has changed the my life physically and spiritually.",avatarUrl: "sheky.jpg"},
   ];
   const { data: eventsData } = useListEvents({ limit: 3, upcoming: true });
   const events = eventsData ?? [

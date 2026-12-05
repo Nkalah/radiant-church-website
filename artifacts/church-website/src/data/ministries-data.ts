@@ -211,7 +211,7 @@ export const ministriesData: Minister[] = [
     socialLinks: {},
   },
 {
-  id: 5,
+  id: 15,
   name: "Pastor Andrew",
   category: "Ministry Pioneer",
   leader: "Foundational Ministry Servant",
@@ -220,7 +220,7 @@ export const ministriesData: Minister[] = [
   description:
     "One of the pioneering servants who helped establish and guide the ministry in India. Through his dedication, spiritual guidance, and commitment to God's work, he played an important role in the early journey of the ministry.",
 
-  imageUrl: "/andrew00.jpeg",
+  imageUrl: "/images/andrew00.jpeg",
 
   bio:
     "Pastor Andrew holds a special place in the history of our ministry in India. During the early days, when the ministry was still taking its first steps and had only a few members, he was among those who helped guide, support, and establish the work of God.\n\nHe played an important role in leading and facilitating online services, helping keep the ministry connected and spiritually encouraged during its foundational season. His willingness to serve, guide others, and contribute to the work was part of the foundation upon which the ministry continued to grow.\n\nHe was not the overall leader or bishop of the ministry, but one of the faithful servants who helped guide the work in India during its early beginnings. His contribution remains an important part of our story.\n\nThough he has graduated to glory, the impact of his service and the part he played in the early journey of the ministry will always be remembered. We honour his life, his dedication, and his contribution to the work of God in India.",
@@ -256,9 +256,9 @@ export const ministriesData: Minister[] = [
   languages: ["English , Shona"],
 
   galleryImages: [
-    "/andrew00.jpeg",
-    "/pastor andrew.jpeg",
-    "/pastorandrew2.jpeg"
+    "/images/andrew00.jpeg",
+    "/images/pastor andrew.jpeg",
+    "/images/pastorandrew2.jpeg"
   ],
 
   recentEvents: [],
