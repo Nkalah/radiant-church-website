@@ -115,7 +115,7 @@ export const ministriesData: Minister[] = [
       "And the things you have heard me say in the presence of many witnesses entrust to reliable people who will also be qualified to teach others.",
     scriptureReference: "2 Timothy 2:2",
     yearsInMinistry: 11,
-    assembly: "Peniel Assembly",
+    assembly: "Salem Assembly",
     state: "Punjab",
     email: "leadership@afmindia.org",
     phone: "+91 98765 00003",
@@ -257,7 +257,6 @@ export const ministriesData: Minister[] = [
 
   galleryImages: [
     "/images/andrew00.jpeg",
-    "/images/pastor andrew.jpeg",
     "/images/pastorandrew2.jpeg"
   ],
 
