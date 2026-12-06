@@ -5,7 +5,10 @@ import { PageHero } from "../components/PageHero";
 
 export default function Blog() {
   const { data: postsData } = useListBlogPosts();
-  const posts = postsData ?? [
+  const apiPosts = Array.isArray(postsData)
+    ? postsData
+    : (postsData as unknown as { data?: unknown } | undefined)?.data;
+  const posts = Array.isArray(apiPosts) ? apiPosts : [
     { id: 1, title: "Walking by Faith in an Age of Uncertainty", category: "Devotional", publishedAt: "June 1, 2026", author: "Reverend N.Jecheche", excerpt: "In a world full of noise and confusion, what does it truly mean to walk by faith and not by sight? A reflection on trusting God in every season.", imageUrl: "rev.jpg" },
     { id: 2, title: "The Power of Corporate Prayer", category: "Teaching", publishedAt: "May 20, 2026", author: "Minister Shekinah", excerpt: "When believers gather together in one accord, something powerful happens. Discover why corporate prayer is essential to the life of the church.", imageUrl: "sheky.jpg" },
     { id: 3, title: "Raising a Generation for God", category: "Youth", publishedAt: "May 10, 2026", author: "Pastor B.Makunda", excerpt: "Our youth are not the church of tomorrow — they are the church of today. Here is how we can invest in the next generation of believers.", imageUrl: "pastor.jpg" },

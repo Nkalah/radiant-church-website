@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 import { PageHero } from "../components/PageHero";
 
 const fallbackPosts: Record<number, any> = {
-  1: { id: 1, title: "Walking by Faith in an Age of Uncertainty", category: "Devotional", publishedAt: "June 1, 2026", author: "Reverend N.Jecheche", readTime: "5 min read", excerpt: "In a world full of noise and confusion, what does it truly mean to walk by faith and not by sight?", imageUrl: "https://i.pinimg.com/736x/50/79/e2/5079e269d0c50fa9b276b7f4586e3d05.jpg", content: null },
-  2: { id: 2, title: "The Power of Corporate Prayer", category: "Teaching", publishedAt: "May 20, 2026", author: "Minister Shekinah", readTime: "4 min read", excerpt: "When believers gather together in one accord, something powerful happens.", imageUrl: "https://t4.ftcdn.net/jpg/02/02/26/31/240_F_202263179_ot14Mrgl2kReuQVRSAJgUomx98zItbWX.jpg", content: null },
-  3: { id: 3, title: "Raising a Generation for God", category: "Youth", publishedAt: "May 10, 2026", author: "Pastor B.Makunda", readTime: "6 min read", excerpt: "Our youth are not the church of tomorrow — they are the church of today.", imageUrl: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800", content: null },
+  1: { id: 1, title: "Walking by Faith in an Age of Uncertainty", category: "Devotional", publishedAt: "June 1, 2026", author: "Reverend N.Jecheche", readTime: "5 min read", excerpt: "In a world full of noise and confusion, what does it truly mean to walk by faith and not by sight?", imageUrl: "/images/blog-1.png", content: null },
+  2: { id: 2, title: "The Power of Corporate Prayer", category: "Teaching", publishedAt: "May 20, 2026", author: "Minister Shekinah", readTime: "4 min read", excerpt: "When believers gather together in one accord, something powerful happens.", imageUrl: "/images/blog-2.png", content: null },
+  3: { id: 3, title: "Raising a Generation for God", category: "Youth", publishedAt: "May 10, 2026", author: "Pastor B.Makunda", readTime: "6 min read", excerpt: "Our youth are not the church of tomorrow — they are the church of today.", imageUrl: "/images/blog-1.png", content: null },
 };
 
 export default function BlogDetail() {
