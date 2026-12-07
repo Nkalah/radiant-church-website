@@ -314,10 +314,10 @@ export const assemblies: Assembly[] = [
     cardImage: "/bethel.jpeg",
     leaders: [
       {
-        name: "Shekainah Mapepa ",
+        name: " T. Nkala ",
         position: "Preceeding Minister",
         bio: "Minister brings a heart of compassion and a gift for building community wherever he ministers.",
-        photo: "/images/nkala.jpg",
+        photo: "/nkala.jpg",
       },
     ],
     serviceTimes: [
@@ -361,7 +361,7 @@ export const assemblies: Assembly[] = [
         name: "Shekainah Mapepa ",
         position: "Preceeding Minister",
         bio: "Minister brings a heart of compassion and a gift for building community wherever he ministers.",
-        photo: "/images/sheky.jpg",
+        photo: "/sheky.jpg",
       },
     ],
     serviceTimes: [
