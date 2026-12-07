@@ -97,7 +97,18 @@ export default function AssemblyDetail() {
           <p className="text-xs uppercase tracking-widest text-muted-foreground font-medium mb-4">Our Leaders</p>
           <h2 className="font-serif text-4xl mb-10">Leadership Team</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {assembly.leaders.map((leader, i) => (
+            {assembly.leaders.map((leader, i) => leader.presentation === "banner" ? (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="md:col-span-2 lg:col-span-3 overflow-hidden rounded-2xl"
+              >
+                <img src={leader.photo} alt={leader.name} className="block h-auto w-full" />
+              </motion.div>
+            ) : (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, y: 20 }}

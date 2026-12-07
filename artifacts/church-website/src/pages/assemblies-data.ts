@@ -3,6 +3,7 @@ export interface Leader {
   position: string;
   bio: string;
   photo: string;
+  presentation?: "banner";
 }
 
 export interface ServiceTime {
@@ -107,7 +108,8 @@ export const assemblies: Assembly[] = [
         name: "Minister Bertha",
         position: "Preceeding Minister",
         bio: "Minster  has served the Lord faithfully for over a decade, leading with a heart for evangelism and discipleship.",
-        photo: "/images/MINISTER BERTHA.jpeg",
+        photo: "/images/miniberthabanner.jpeg",
+        presentation: "banner",
       },
       
     ],
