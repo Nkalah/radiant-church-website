@@ -1,27 +1,28 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { useState } from "react";
-import { useListSermons } from "@workspace/api-client-react";
+import { useListSermons, type Sermon } from "@workspace/api-client-react";
 import { Button } from "@/components/ui/button";
 import { PageHero } from "../components/PageHero";
 import { Input } from "@/components/ui/input";
-
-const fallbackSermons = [
-  { id: 1, title: "Word to the Spirit", series: "Comming Soon", speaker: "Reverend N.Jecheche", date: "May 31, 2026", thumbnailUrl: "/images/sermon-1.png" },
-  { id: 2, title: "Identified with Christ", series: "Comming Soon", speaker: "Minister Shekinah", date: "May 25, 2026", thumbnailUrl: "/images/sermon-2.png" },
-  { id: 3, title: "Identified With Christ", series: "Comming Soon", speaker: "Reverend N.Jecheche", date: "April 05, 2026", thumbnailUrl: "/images/sermon-3.png" },
-  { id: 4, title: "Most Beloved Apostle", series: "Comming Soon", speaker: "Reverend N.Jecheche", date: "May 11, 2026", thumbnailUrl: "/images/sermon-1.png" },
-  { id: 5, title: "The Great Unveiling", series: "Coming Soon", speaker: "Pastor B.Makunda", date: "June 11, 2026", thumbnailUrl: "/images/sermon-2.png" },
-  { id: 6, title: "Ichabod", series: "Coming Soon", speaker: "Reverend N.Jecheche", date: "April 12, 2026", thumbnailUrl: "/images/sermon-3.png" },
-];
+import { fallbackSermons, firstTeaching } from "../data/sermons";
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 
 export default function Sermons() {
   const { data: sermonsData } = useListSermons({ limit: 12 });
-  const sermons = Array.isArray(sermonsData) ? sermonsData : fallbackSermons;
+  const sermons = Array.isArray(sermonsData)
+    ? [firstTeaching, ...sermonsData.filter((sermon) => sermon.id !== firstTeaching.id)]
+    : fallbackSermons;
 
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("all");
   const [filterValue, setFilterValue] = useState("");
+  const [selectedSermon, setSelectedSermon] = useState<Sermon | null>(null);
 
   const speakers = [...new Set(sermons.map((s) => s.speaker))];
   const series = [...new Set(sermons.map((s) => s.series))];
@@ -46,6 +47,10 @@ export default function Sermons() {
         description="Messages of hope, faith, and transformation. Browse our recent teachings."
       />
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 md:py-20 lg:px-8">
+        <div className="mb-10 text-center">
+          <h2 className="font-serif text-3xl text-foreground sm:text-4xl">Latest Sermons</h2>
+          <p className="mt-2 text-muted-foreground">Watch powerful teachings from AFM India.</p>
+        </div>
 
         <div className="mb-12 flex flex-col sm:flex-row gap-4 justify-between items-start">
           <div className="flex w-full sm:max-w-sm space-x-2">
@@ -100,41 +105,91 @@ export default function Sermons() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.1 }}
-                className="group cursor-pointer"
+                className="group overflow-hidden rounded-lg border border-border bg-card shadow-sm transition-shadow hover:shadow-md"
               >
-                <Link href={`/sermons/${sermon.id}`}>
-                  <div className="aspect-video overflow-hidden relative mb-6">
-                    <img
-                      src={sermon.thumbnailUrl || `/images/sermon-${(i % 3) + 1}.png`}
-                      alt={sermon.title}
-                      onError={(e) => {
-                        e.currentTarget.onerror = null;
-                        e.currentTarget.src = `/images/sermon-${(i % 3) + 1}.png`;
-                      }}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-afm-navy/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                      <div className="w-16 h-16 rounded-full border border-afm-white flex items-center justify-center text-afm-white backdrop-blur-sm">
+                <div className="relative aspect-video overflow-hidden bg-muted">
+                  <img
+                    src={sermon.thumbnailUrl || `/images/sermon-${(i % 3) + 1}.png`}
+                    alt=""
+                    onError={(e) => {
+                      e.currentTarget.onerror = null;
+                      e.currentTarget.src = `/images/sermon-${(i % 3) + 1}.png`;
+                    }}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  {sermon.id === firstTeaching.id && (
+                    <span className="absolute left-2 top-2 rounded bg-afm-gold px-2 py-1 text-xs font-medium text-afm-navy">
+                      Featured
+                    </span>
+                  )}
+                  {sermon.videoUrl ? (
+                    <button
+                      type="button"
+                      aria-label={`Play ${sermon.title}`}
+                      onClick={() => setSelectedSermon(sermon)}
+                      className="absolute inset-0 flex items-center justify-center bg-afm-navy/10 text-afm-white transition-colors hover:bg-afm-navy/25"
+                    >
+                      <span className="flex h-14 w-14 items-center justify-center rounded-full bg-afm-white/90 text-2xl text-afm-gold shadow-md">
                         ▶
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-start mb-2">
-                    <span className="text-primary text-xs uppercase tracking-widest">{sermon.series}</span>
-                    <span className="text-muted-foreground text-xs font-mono">{sermon.date}</span>
-                  </div>
-                  <h3 className="font-serif text-2xl mb-2 group-hover:text-primary transition-colors">
+                      </span>
+                    </button>
+                  ) : (
+                    <Link
+                      href={`/sermons/${sermon.id}`}
+                      aria-label={`View ${sermon.title}`}
+                      className="absolute inset-0 flex items-center justify-center bg-afm-navy/0 text-afm-white transition-colors hover:bg-afm-navy/25"
+                    >
+                      <span className="flex h-14 w-14 items-center justify-center rounded-full bg-afm-white/90 text-2xl text-afm-gold opacity-0 shadow-md transition-opacity group-hover:opacity-100">
+                        ▶
+                      </span>
+                    </Link>
+                  )}
+                </div>
+                <div className="p-5">
+                  <h3 className="font-serif text-lg font-semibold uppercase leading-relaxed text-foreground">
                     {sermon.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm font-light">
-                    {sermon.speaker}
+                  <p className="mt-2 text-sm text-muted-foreground">
+                    {sermon.description || `${sermon.series} · ${sermon.speaker}`}
                   </p>
-                </Link>
+                  <p className="mt-3 text-xs text-muted-foreground">
+                    {sermon.speaker} · {sermon.date}
+                  </p>
+                </div>
               </motion.div>
             ))}
           </div>
         )}
       </div>
+      <Dialog
+        open={Boolean(selectedSermon)}
+        onOpenChange={(open) => {
+          if (!open) setSelectedSermon(null);
+        }}
+      >
+        <DialogContent className="max-w-4xl gap-0 overflow-hidden rounded-lg border-0 bg-card p-0">
+          {selectedSermon && (
+            <>
+              <DialogHeader className="border-b border-border px-5 py-4 pr-12">
+                <DialogTitle className="font-serif text-base font-semibold leading-snug">
+                  {selectedSermon.title}
+                </DialogTitle>
+              </DialogHeader>
+              <video
+                key={selectedSermon.videoUrl}
+                src={selectedSermon.videoUrl ?? undefined}
+                controls
+                autoPlay
+                playsInline
+                preload="metadata"
+                className="aspect-video w-full bg-black"
+              >
+                Your browser does not support HTML video.
+              </video>
+            </>
+          )}
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }
