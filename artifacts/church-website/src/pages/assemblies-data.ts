@@ -198,7 +198,7 @@ export const assemblies: Assembly[] = [
         name: "Minister Nyahsadzashe Chibwe",
         position: "Preceeding Minister",
         bio: "Minister Nyasha is a passionate evangelist who believes God wants to pour out His Spirit on all flesh in this generation.",
-        photo: "/images/mininathbanner.jpeg",
+        photo: "/images/mininyashabanner.jpeg",
         presentation: "banner",
     
 
@@ -338,7 +338,7 @@ export const assemblies: Assembly[] = [
         name: "Shekainah Mapepa ",
         position: "Preceeding Minister",
         bio: "Minister brings a heart of compassion and a gift for building community wherever he ministers.",
-        photo: "/images/sheky.jpeg",
+        photo: "/images/sheky.jpg",
       },
     ],
     serviceTimes: [
