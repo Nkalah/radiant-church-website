@@ -59,7 +59,7 @@ export const assemblies: Assembly[] = [
     email: "shiloh@afmindia.org",
     established: "29 December 2024",
     heroImage: "/shiloh01.jpg",
-    cardImage: "shiloh02.jpg",
+    cardImage: "/shiloh02.jpg",
     leaders: [
        {
         name: "Minister Abide",
