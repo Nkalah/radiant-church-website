@@ -61,11 +61,12 @@ export const assemblies: Assembly[] = [
     heroImage: "/shiloh01.jpg",
     cardImage: "shiloh02.jpg",
     leaders: [
-      {
-        name: "Minister Chiwara",
+       {
+        name: "Minister Abide",
         position: "Preceeding Minister",
-        bio: "Minister carries a deep burden for revival and leads the assembly with prophetic vision and pastoral care.",
-        photo: "/images/MINISTER ABIDE OG.jpeg",
+        bio: "Minster  has served the Lord faithfully for some months, leading with a heart for evangelism and discipleship.",
+        photo: "/images/miniabidebanner.jpeg",
+        presentation: "banner",
       },
     ],
     serviceTimes: [
@@ -107,7 +108,7 @@ export const assemblies: Assembly[] = [
       {
         name: "Minister Bertha",
         position: "Preceeding Minister",
-        bio: "Minster  has served the Lord faithfully for over a decade, leading with a heart for evangelism and discipleship.",
+        bio: "Minster  has served the Lord faithfully for sometime, leading with a heart for evangelism and discipleship.",
         photo: "/images/miniberthabanner.jpeg",
         presentation: "banner",
       },
@@ -148,10 +149,13 @@ export const assemblies: Assembly[] = [
     cardImage: "/peniel2.0.jpg",
     leaders: [
       {
-        name: "Nathaniel",
+       
+        name: "Minister Bertha",
         position: "Preceeding Minister",
         bio: "MInister Nathaniel is an anointed teacher of the Word with a passion for seeing every believer grow to spiritual maturity.",
-        photo: "/images/MINISTER NATHANIEL.jpeg",
+        photo: "/images/mininathbanner.jpeg",
+        presentation: "banner",
+    
       },
     ],
     serviceTimes: [
@@ -190,10 +194,15 @@ export const assemblies: Assembly[] = [
     cardImage: "/reho2.jpg",
     leaders: [
       {
-        name: "Nyashadzashe Chibwe ",
-        position: "Precceeding Minister",
+      
+        name: "Minister Nyahsadzashe Chibwe",
+        position: "Preceeding Minister",
         bio: "Minister Nyasha is a passionate evangelist who believes God wants to pour out His Spirit on all flesh in this generation.",
-        photo: "/images/MINISTER NYASHA.jpeg",
+        photo: "/images/mininathbanner.jpeg",
+        presentation: "banner",
+    
+
+        
       },
     ],
     serviceTimes: [
@@ -232,10 +241,13 @@ export const assemblies: Assembly[] = [
     cardImage: "/ko03.jpg",
     leaders: [
       {
-        name: "Faith ",
+      
+        name: "Minister Faith",
         position: "Preceeding Minister",
         bio: "Minister brings a heart of compassion and a gift for building community wherever he ministers.",
-        photo: "/images/MINISTER FAITH 1.jpeg",
+        photo: "/images/minifaithbanner.jpeg",
+        presentation: "banner",
+    
       },
     ],
     serviceTimes: [
@@ -277,10 +289,12 @@ export const assemblies: Assembly[] = [
     cardImage: "/bethel.jpeg",
     leaders: [
       {
-        name: "T.Nkala ",
+        
+        name: "Minister T. Nkala",
         position: "Preceeding Minister",
         bio: "Minister brings a heart of compassion and a gift for building community wherever he ministers.",
-        photo: "/bethel.jpeg",
+        photo: "/images/mininathbanner.jpeg",
+        presentation: "banner",
       },
     ],
     serviceTimes: [
