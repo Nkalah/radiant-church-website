@@ -68,6 +68,13 @@ export const assemblies: Assembly[] = [
         photo: "/images/miniabidebanner.jpeg",
         presentation: "banner",
       },
+       {
+        name: "Minister Tine",
+        position: "State Minister",
+        bio: "Minster  has served the Lord faithfully for some months, leading with a heart for evangelism and discipleship.",
+        photo: "/images/minitinebanner.jpeg",
+        presentation: "banner",
+      },
     ],
     serviceTimes: [
       { day: "Sunday", name: "Morning Worship", time: "10:00 AM" },
@@ -154,6 +161,15 @@ export const assemblies: Assembly[] = [
         position: "Preceeding Minister",
         bio: "MInister Nathaniel is an anointed teacher of the Word with a passion for seeing every believer grow to spiritual maturity.",
         photo: "/images/mininathbanner.jpeg",
+        presentation: "banner",
+    
+      },
+      {
+       
+        name: "Minister Bertha",
+        position: "Preceeding Minister",
+        bio: "MInister Nathaniel is an anointed teacher of the Word with a passion for seeing every believer grow to spiritual maturity.",
+        photo: "/images/miniisaacbanner.jpeg",
         presentation: "banner",
     
       },
@@ -249,6 +265,15 @@ export const assemblies: Assembly[] = [
         presentation: "banner",
     
       },
+      {
+       
+        name: "Minister Bertha",
+        position: "Preceeding Minister",
+        bio: "MInister Nathaniel is an anointed teacher of the Word with a passion for seeing every believer grow to spiritual maturity.",
+        photo: "/images/minikaylabanner.jpeg",
+        presentation: "banner",
+    
+      },
     ],
     serviceTimes: [
       { day: "Sunday", name: "Morning Worship", time: "10:00 AM" },
@@ -289,12 +314,10 @@ export const assemblies: Assembly[] = [
     cardImage: "/bethel.jpeg",
     leaders: [
       {
-        
-        name: "Minister T. Nkala",
+        name: "Shekainah Mapepa ",
         position: "Preceeding Minister",
         bio: "Minister brings a heart of compassion and a gift for building community wherever he ministers.",
-        photo: "/images/mininathbanner.jpeg",
-        presentation: "banner",
+        photo: "/images/nkala.jpg",
       },
     ],
     serviceTimes: [
