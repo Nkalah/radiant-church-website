@@ -74,7 +74,7 @@ const timeline: TimelineEntry[] = [
         the spiritual leadership and guidance of{" "}
         <strong>Bishop Blessing Makunda</strong>, who provided oversight and
         direction from Zimbabwe. Among the pioneering individuals who became
-        the <strong>founding ministers</strong> of the Mission were Nkosilomusa
+        the <strong>founding ministers</strong> of the Mission were Pastor Andrew, Nkosilomusa
         Jecheche, Shekaina Mapepa, Praise Murengami and Peter Chokurongerwa,
         working alongside Bishop Makunda.
       </>,

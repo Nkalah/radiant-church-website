@@ -1,9 +1,10 @@
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/ministries", label: "Ministries" },
-  { href: "/history", label: "History" },
+  { href: "/ministries", label: "Leadership" },
+ 
   { href: "/assemblies", label: "Branches" },
+   { href: "/history", label: "History" },
 ];
 
 export const eventLinks = [

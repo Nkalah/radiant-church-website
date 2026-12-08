@@ -3,7 +3,7 @@ import { Link } from "wouter";
 const quickLinks = [
   { label: "About", href: "/about" },
   { label: "Branches", href: "/assemblies" },
-  { label: "Ministries", href: "/ministries" },
+  { label: "Ministers", href: "/Leadership" },
   { label: "Events", href: "/events" },
   { label: "Contact", href: "/contact" },
 ];
