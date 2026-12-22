@@ -311,3 +311,13 @@
   outline: 2px solid hsl(var(--ring));
   outline-offset: 2px;
 }
+
+.expansion-map-canvas > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#afm-expansion li > button {
+  border-radius: 0.75rem;
+}

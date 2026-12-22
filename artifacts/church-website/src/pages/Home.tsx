@@ -137,19 +137,19 @@ export default function Home() {
       <section className="py-24 bg-card text-card-foreground border-y border-border">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8 text-center">
           <div>
-            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.memberCount || "800+"}</h3>
+            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.memberCount || "1000+"}</h3>
             <p className="text-xs uppercase tracking-widest text-muted-foreground">Global Members</p>
           </div>
           <div>
-            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.countriesReached || "6"}</h3>
+            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.countriesReached || "9"}</h3>
             <p className="text-xs uppercase tracking-widest text-muted-foreground">States Reached</p>
           </div>
           <div>
-            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.livesTransformed || "100+"}</h3>
+            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.livesTransformed || "1000+"}</h3>
             <p className="text-xs uppercase tracking-widest text-muted-foreground">Lives Transformed</p>
           </div>
           <div>
-            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.yearsEstablished || "1.5"}</h3>
+            <h3 className="font-serif text-5xl md:text-6xl text-primary mb-2">{stats?.yearsEstablished || "2"}</h3>
             <p className="text-xs uppercase tracking-widest text-muted-foreground">Years Established</p>
           </div>
         </div>
