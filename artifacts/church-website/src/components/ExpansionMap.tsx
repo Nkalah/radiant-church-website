@@ -1,10 +1,13 @@
 const locations = [
-  { name: "Andhra Pradesh", detail: "State", x: 40.344, y: 66.5 },
-  { name: "Haryana", detail: "State", x: 30.266, y: 27.515 },
-  { name: "Gujarat", detail: "State", x: 16.609, y: 48.824 },
-  { name: "Punjab", detail: "State", x: 28.188, y: 22.338 },
-  { name: "Banur", detail: "Punjab", x: 32.094, y: 23.706 },
-  { name: "Greater Noida", detail: "Uttar Pradesh", x: 34.406, y: 30.044 },
+  { name: "Punjab", detail: "State", x: 28.159, y: 23.981 },
+  { name: "Haryana", detail: "State", x: 29.974, y: 29.356 },
+  { name: "Uttar Pradesh", detail: "State", x: 43.925, y: 35.889 },
+  { name: "Chhattisgarh", detail: "State", x: 46.167, y: 54.731 },
+  { name: "Gujarat", detail: "State", x: 17.101, y: 50.263 },
+  { name: "Uttarakhand", detail: "State", x: 39.458, y: 26.920 },
+  { name: "Himachal Pradesh", detail: "State", x: 33.361, y: 21.671 },
+  { name: "Andhra Pradesh", detail: "State", x: 40.368, y: 70.106 },
+  { name: "Madhya Pradesh", detail: "State", x: 39.676, y: 45.515 },
 ];
 
 export function ExpansionMap() {
@@ -22,8 +25,7 @@ export function ExpansionMap() {
             Growing across India
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-afm-navy/70 sm:text-lg">
-            Our church communities serve in Andhra Pradesh, Haryana, Gujarat and
-            Punjab, with local locations in Banur and Greater Noida.
+            Our church communities serve across nine states in India.
           </p>
         </div>
 
@@ -32,7 +34,7 @@ export function ExpansionMap() {
             <div className="relative mx-auto w-full max-w-[540px]">
               <img
                 src="/india-afm-expansion-map.svg"
-                alt="Map of India with Andhra Pradesh, Gujarat, Haryana, and Punjab highlighted and AFM markers for six locations."
+                alt="Map of India with Punjab, Haryana, Uttar Pradesh, Chhattisgarh, Gujarat, Uttarakhand, Himachal Pradesh, Andhra Pradesh, and Madhya Pradesh highlighted."
                 className="mx-auto block h-auto w-full"
                 loading="lazy"
               />
