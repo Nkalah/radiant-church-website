@@ -99,9 +99,9 @@ At AFM Church India, everyone is welcome to grow in faith, experience the presen
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <div className="order-2 lg:order-1 relative aspect-square lg:aspect-[4/5] max-w-md mx-auto w-full">
             <img 
-              src="mom.jpg"
+              src="past.jpg"
               alt="Pastor B. Makunda, AFM India leader"
-              className="w-full h-full object-cover grayscale-0 md:grayscale"
+              className="w-full h-full object-cover "
             />
           </div>
           <div className="order-1 lg:order-2">
