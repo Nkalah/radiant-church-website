@@ -441,7 +441,7 @@ export const assemblies: Assembly[] = [
   
 {
     id: "9",
-    slug: "petra",
+    slug: "Banur",
     name: "Petra Assembly",
     tagline: "Rock of Ages",
     description:
