@@ -456,10 +456,11 @@ export const assemblies: Assembly[] = [
     cardImage: "/afm-carousel-logo.png",
     leaders: [
       {
-        name: "Minister Tinevimbo",
-        position: "Assembly Leader",
-        bio: "",
-        photo: "",
+        name: "Minister Tine",
+        position: "State Minister",
+        bio: "Minster  has served the Lord faithfully for some months, leading with a heart for evangelism and discipleship.",
+        photo: "/images/minitinebanner.jpeg",
+        presentation: "banner",
       },
     ],
     serviceTimes: [],
