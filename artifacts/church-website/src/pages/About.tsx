@@ -113,7 +113,6 @@ At AFM Church India, everyone is welcome to grow in faith, experience the presen
 Through their leadership, the church continues to grow as a community of faith dedicated to worship, prayer, biblical teaching, and outreach. Their vision is to equip believers for ministry, strengthen families, raise future leaders, and prepare God's people for the return of our Lord Jesus Christ.
 
 Together, they continue to serve with humility and dedication, building a Christ-centered church that impacts lives, communities, and future generations for the glory of God.
-.
             </p>
           </div>
         </div>

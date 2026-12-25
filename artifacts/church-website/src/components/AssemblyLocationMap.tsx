@@ -1,6 +1,8 @@
 import type { Assembly, AssemblyMapLocation } from "../pages/assemblies-data";
 
 const stateMapFiles: Record<AssemblyMapLocation["state"], string> = {
+  "Andhra Pradesh": "andhra-pradesh",
+  Chhattisgarh: "chhattisgarh",
   Gujarat: "gujarat",
   Haryana: "haryana",
   Punjab: "punjab",

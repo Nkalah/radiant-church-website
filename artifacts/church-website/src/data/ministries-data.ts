@@ -47,14 +47,17 @@ export const ministriesData: Minister[] = [
   },
   {
     id: 2,
-    name: "Overseer Of Youth Ministry",
+    name: " Nkosilomusa Jecheche",
     category: "Reverend",
     leader: "Reverend N.Jecheche",
     meetingTime: "Punjab",
     description:
-      "A vibrant community for young people to grow in faith, build lasting friendships, and discover their God-given purpose and calling.",
+      "Dedicated to serving God and advancing His Kingdom through faithful leadership and service.",
     imageUrl: "/rev.jpg",
-    bio: "Reverend N. Jecheche carries a deep conviction that the future of the church rests in how well it disciples its young people today. That conviction has shaped a ministry marked by energy, authenticity, and a refusal to let youth work be an afterthought.\n\nHis own calling was sparked in his teenage years, watching a generation drift from faith for lack of anyone willing to walk alongside them. That memory still drives every youth gathering, retreat, and mentoring conversation he leads.\n\nHe approaches leadership as relationship first and instruction second — believing young people follow people before they follow programs. Under his oversight, youth ministry has grown from informal gatherings into a structured, Spirit-led movement reaching several assemblies.\n\nHis passion remains constant: to see a generation rise that knows Christ for themselves, not secondhand, and carries that conviction into every sphere of life.",
+    bio:
+      "Reverend Nkosilomusa Jecheche Nkosilomusa Jecheche is a Zimbabwean-born minister of the Gospel, originally from Gutu, Masvingo, Zimbabwe. From childhood, he developed a deep love for God and a conviction to dedicate his life to His service. His journey in ministry has been marked by a growing passion for the Word of God and an unwavering commitment to serving Christ. Having been part of the pioneering journey of the Apostolic Faith Mission in India, he has grown in ministry and leadership under the spiritual oversight of Bishop Blessing Makunda, continuing to serve the Church in his present capacity as a Reverend.\n\n" +
+      "His ministry is centred on the advancement of sound biblical doctrine and the pursuit of righteousness. He carries a deep passion for winning souls for Jesus Christ, establishing believers in the truth of God's Word, and seeing lives transformed through genuine discipleship and spiritual maturity. His vision extends beyond geographical boundaries, with a burden to see the Gospel established and believers discipled in India and across the nations.\n\n" +
+      "Beyond ministry, Reverend Jecheche is an Aerospace Engineer and scientific researcher, with published research in the field of aerodynamics. His professional pursuits reflect his appreciation for knowledge, innovation, and excellence. His overarching vision is to see souls won for Jesus Christ, believers firmly grounded in sound doctrine, and a generation committed to righteousness and the advancement of God's Kingdom.",
     quote: "Raising a generation that knows Christ for themselves, not secondhand.",
     vision: "To see young people fully devoted to Christ, equipped to lead and unafraid to be different.",
     mission: [

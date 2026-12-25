@@ -59,7 +59,7 @@ function AssemblyCard({ assembly, expanded }: AssemblyCardProps) {
         <MapPin aria-hidden="true" size={15} className="shrink-0 text-afm-red" />
         {assembly.mapLocation.city}
       </p>
-      <p className="mt-3 text-sm leading-relaxed text-afm-navy/70">
+      <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-afm-navy/70">
         {assembly.description}
       </p>
 
@@ -251,8 +251,7 @@ export function ExpansionMap() {
             Growing across India
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-afm-navy/70 sm:text-lg">
-            Discover AFM India&apos;s church assemblies and ministry across the
-            nation.
+            Established Across India&apos;s Our church assemblies are established across multiple states of India, including Punjab, Haryana, Uttar Pradesh, Gujarat, Andhra Pradesh, Chhattisgarh and beyond. Through our local assemblies, we remain committed to worship, fellowship, soul-winning and discipleship.
           </p>
         </div>
 

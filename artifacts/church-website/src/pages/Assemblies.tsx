@@ -5,19 +5,18 @@ import { assemblies } from "./assemblies-data";
 import { PageHero } from "../components/PageHero";
 
 const stats = [
-  { label: "Assemblies", value: "7", icon: Church },
-  { label: "Members", value: "500+", icon: Users },
-  { label: "Ministers", value: "13", icon: Heart },
-  { label: "Cities Reached", value: "5+", icon: Globe },
+  { label: "Assemblies", value: "12", icon: Church },
+  { label: "Members", value: "1000+", icon: Users },
+  { label: "States Reached", value: "9+", icon: Globe },
 ];
-
+//Members 1000+, remove number of Ministers, cities must be states, Members 1000+, assmeblies 12+
 export default function Assemblies() {
   return (
     <div className="site-page min-h-screen bg-background text-foreground">
       <PageHero
         eyebrow="AFM India"
         title="Our Assemblies"
-        description="Seven communities, one mission — proclaiming the Gospel of Jesus Christ across Punjab and beyond. Find the assembly nearest to you."
+        description="Growing communities, one mission — proclaiming the Gospel of Jesus Christ across Punjab and beyond. Find the assembly nearest to you."
       />
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 md:py-20 lg:px-8">
 
@@ -26,7 +25,7 @@ export default function Assemblies() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
-          className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 mb-16 md:mb-20"
+          className="mx-auto mb-16 grid max-w-4xl grid-cols-1 gap-3 text-center sm:grid-cols-3 md:mb-20 md:gap-4"
         >
           {stats.map((stat) => {
             const Icon = stat.icon;
@@ -71,7 +70,7 @@ export default function Assemblies() {
                     <MapPin className="w-3 h-3" />
                     <span>{assembly.location}</span>
                   </div>
-                  <p className="text-muted-foreground text-sm font-light leading-relaxed flex-1 mb-6">
+                  <p className="line-clamp-4 whitespace-pre-line text-muted-foreground text-sm font-light leading-relaxed flex-1 mb-6">
                     {assembly.description}
                   </p>
                   <div className="flex items-center gap-2 text-xs uppercase tracking-widest font-medium border-t border-border pt-4 group-hover:text-primary transition-colors">
@@ -111,7 +110,7 @@ export default function Assemblies() {
                     <td className="p-4 font-serif text-base">{assembly.name}</td>
                     <td className="p-4 text-sm text-muted-foreground">{assembly.location}</td>
                     <td className="p-4 text-sm text-muted-foreground font-mono">{assembly.established}</td>
-                    <td className="p-4 text-sm text-muted-foreground font-mono">{assembly.serviceTimes[0].time}</td>
+                    <td className="p-4 text-sm text-muted-foreground font-mono">{assembly.serviceTimes.find((service) => service.day === "Sunday")?.time ?? "Details not listed"}</td>
                     <td className="p-4">
                       <Link href={`/assemblies/${assembly.slug}`}>
                         <span className="text-xs uppercase tracking-widest font-medium hover:text-primary transition-colors">

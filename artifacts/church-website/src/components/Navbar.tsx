@@ -3,6 +3,7 @@ import { Link, useLocation } from "wouter";
 import { ChevronDown, Menu } from "lucide-react";
 import { MobileMenu } from "./MobileMenu";
 import { eventLinks, LOGO_URL, navLinks } from "./navigation";
+import { assemblies } from "../pages/assemblies-data";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -22,10 +23,13 @@ export function Navbar() {
   const isEventsActive = eventLinks.some((link) => isActive(link.href));
   const isExpanded = headerMode === "expanded";
   const isAboutPage = location === "/about";
+  const assembly = assemblies.find((item) => location === `/assemblies/${item.slug}`);
+  const useSolidAssemblyHeader =
+    location.startsWith("/assemblies/") && !assembly?.heroImage;
   const hasDarkBanner =
     location === "/" ||
     location === "/history" ||
-    location.startsWith("/assemblies/") ||
+    Boolean(assembly?.heroImage) ||
     location.startsWith("/events/");
   const expandedTextClass = hasDarkBanner
     ? "text-afm-white"
@@ -94,7 +98,9 @@ export function Navbar() {
       <header
         className={`fixed inset-x-0 top-0 z-50 box-border border-b pt-[env(safe-area-inset-top)] transition-[height,background-color,border-color,box-shadow] duration-300 ease-out ${headerHeight} ${
           isExpanded
-            ? "border-transparent bg-transparent shadow-none backdrop-blur-none"
+            ? useSolidAssemblyHeader
+              ? "border-afm-navy/10 bg-afm-white/95 shadow-sm backdrop-blur-xl"
+              : "border-transparent bg-transparent shadow-none backdrop-blur-none"
             : "border-afm-navy/10 bg-afm-white/95 shadow-sm backdrop-blur-xl"
         }`}
       >
